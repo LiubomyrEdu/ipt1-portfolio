@@ -7,6 +7,7 @@
 
 *07/12/26*
 
+___
 #### 1. Ziel
 **Aufgabe:** Mensa-Erweiterung
 *Ich muss ein Programm in C# erstellen, das den Mensa-Rabatt berechnet.*
