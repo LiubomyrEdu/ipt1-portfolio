@@ -20,7 +20,7 @@ ___
 -	Berechnung des Rabatts abhängig von der Kaufmenge
 ###### Aktualisierung:
 -	Code-Optimierung, Kürzung unnötiger Teile
--	Erstellung einer separaten Klasse "Produkt"
+-	Erstellung einer separaten Klasse `Produkt`
 -	Erstellung einer Liste, die der Verkäufer vor Arbeitsbeginn ausfüllen kann
 -	Aktualisierung des Designs der Nachrichten- und Belegausgabe
 -	Hinzufügen von Textkürzung (Textabschneiden)
